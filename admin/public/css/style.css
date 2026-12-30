@@ -1,0 +1,274 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: #f4f6f8; 
+  overflow-x: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 100%;
+  height: 100vh;
+  background-color: #387dc6;
+  color: #fff;
+  position: fixed;
+}
+
+.logo {
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  border-bottom: 1px solid #1f2933;
+}
+
+.menu {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.menu li {
+  padding: 15px 20px;
+}
+
+.menu li a {
+  color: #cbd5e1;
+  text-decoration: none;
+  display: block;
+}
+
+ 
+
+.menu li a {
+  display: block;
+}
+
+.menu li.active a {
+  background-color: #1e40af;
+  color: #ffffff;
+}
+/* Main Content */
+/* .main-content {
+  margin-left: 240px;
+  width: calc(100% - 240px);
+  background-color: aqua;
+} */
+
+
+.main-content {
+  margin-left: 240px;           /* ✅ KEY */
+  min-height: 100vh;
+  width: calc(100% - 240px);
+  background-color: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+
+/* Topbar */
+.topbar {
+  height: 60px;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-profile img {
+  border-radius: 50%;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Content Box */
+.content-box {
+  background-color: #fff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* =========================
+   TABLETS (≤1024px)
+========================= */
+@media (max-width: 1024px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================
+   MOBILE & TABLET (≤768px)
+========================= */
+@media (max-width: 768px) {
+
+  body {
+    flex-direction: column;
+  }
+
+  /* ===== SIDEBAR ===== */
+  .sidebar {
+    width: 240px;
+    height: 100vh;
+    background-color: #387dc6;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    left: -240px; /* hidden by default */
+    z-index: 1000;
+    transition: left 0.3s ease;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+
+  /* ===== LOGO ===== */
+  .logo {
+    text-align: left;
+    padding: 16px 20px;
+    font-size: 18px;
+  }
+
+  /* ===== MENU ===== */
+  .menu {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+  }
+
+  .menu li {
+    width: 100%;
+    text-align: left;
+    padding: 12px 20px;
+    white-space: nowrap;
+  }
+
+  /* ===== MAIN CONTENT ===== */
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  /* ===== TOPBAR ===== */
+  .topbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    height: auto;
+    padding: 12px 15px;
+  }
+
+  /* ===== CARDS ===== */
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================
+   SMALL MOBILE (≤480px)
+========================= */
+@media (max-width: 480px) {
+
+  .admin-profile span {
+    display: none;
+  }
+
+  .card p {
+    font-size: 20px;
+  }
+
+  .logo {
+    font-size: 16px;
+  }
+
+  .topbar {
+    padding: 10px 12px;
+  }
+}
+
+/* =========================
+   MENU BUTTON
+========================= */
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+/* Show menu button on mobile */
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+}
+
+
+/* LOGO FIX */
+.logo-box {
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-img {
+  max-width: 140px; /* perfect sidebar size */
+  height: auto;
+  object-fit: contain;
+}

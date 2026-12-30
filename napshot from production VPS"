@@ -1,0 +1,173 @@
+admin/.gitignore:9: new blank line at EOF.
+admin/config/db.js:32: new blank line at EOF.
+admin/controllers/enrollment.controller.js:144: trailing whitespace.
+[32m+[m[41m    [m
+admin/models/coursePackage.js:20: trailing whitespace.
+[32m+[m[41m    [m
+admin/models/payment.js:11: trailing whitespace.
+[32m+[m[32m    status: {[m[41m [m
+admin/models/payment.js:12: trailing whitespace.
+[32m+[m[32m      type: String,[m[41m [m
+admin/models/payment.js:13: trailing whitespace.
+[32m+[m[32m      enum: ["PENDING", "UNDER_REVIEW", "SUCCESS", "REJECTED"],[m[41m [m
+admin/models/payment.js:14: trailing whitespace.
+[32m+[m[32m      default: "PENDING"[m[41m [m
+admin/public/css/style.css:14: trailing whitespace.
+[32m+[m[32m  background-color: #f4f6f8;[m[41m [m
+admin/public/css/style.css:49: trailing whitespace.
+[32m+[m[41m [m
+admin/public/js/ajax.js:10: trailing whitespace.
+[32m+[m[32m  const currentStatus = badge.data("status");[m[41m [m
+admin/public/js/ajax.js:29: trailing whitespace.
+[32m+[m[41m        [m
+admin/public/js/script.js:32: trailing whitespace.
+[32m+[m[41m  [m
+admin/public/js/script.js:33: trailing whitespace.
+[32m+[m[41m  [m
+admin/routes/couponRoutes.js:26: trailing whitespace.
+[32m+[m[41m    [m
+admin/routes/courseRoutes.js:165: trailing whitespace.
+[32m+[m[41m        [m
+admin/utils/sendmail.js:66: new blank line at EOF.
+admin/views/auth/setup-password.ejs:14: trailing whitespace.
+[32m+[m[41m    [m
+admin/views/dashboard.ejs:330: trailing whitespace.
+[32m+[m[41m [m
+admin/views/enrollments/list.ejs:67: trailing whitespace.
+[32m+[m[41m          [m
+admin/views/enrollments/list.ejs:308: trailing whitespace.
+[32m+[m[41m            [m
+admin/views/enrollments/list.ejs:352: trailing whitespace.
+[32m+[m[32m        <%[m[41m [m
+admin/views/enrollments/list.ejs:355: trailing whitespace.
+[32m+[m[41m        [m
+admin/views/enrollments/list.ejs:356: trailing whitespace.
+[32m+[m[32m        if (startPage > 1) {[m[41m [m
+admin/views/enrollments/view.ejs:185: trailing whitespace.
+[32m+[m[41m  [m
+admin/views/layouts/footer.ejs:1: trailing whitespace.
+[32m+[m[41m [m
+admin/views/layouts/footer.ejs:6: trailing whitespace.
+[32m+[m[32m</html>[m[41m [m
+admin/views/layouts/header.ejs:34: trailing whitespace.
+[32m+[m[41m [m
+admin/views/layouts/header.ejs:34: new blank line at EOF.
+admin/views/payments/list.ejs:83: trailing whitespace.
+[32m+[m[41m          [m
+admin/views/payments/list.ejs:158: trailing whitespace.
+[32m+[m[41m          [m
+admin/views/payments/list.ejs:419: trailing whitespace.
+[32m+[m[41m            [m
+admin/views/payments/list.ejs:456: trailing whitespace.
+[32m+[m[32m        <%[m[41m [m
+admin/views/payments/list.ejs:459: trailing whitespace.
+[32m+[m[41m        [m
+admin/views/payments/list.ejs:460: trailing whitespace.
+[32m+[m[32m        if (startPage > 1) {[m[41m [m
+admin/views/payments/view.ejs:245: trailing whitespace.
+[32m+[m[32m          }).then((result) => {[m[41m [m
+admin/views/payments/view.ejs:259: trailing whitespace.
+[32m+[m[32m              success: function (res) {[m[41m [m
+admin/views/users.ejs:210: trailing whitespace.
+[32m+[m[41m      [m
+admin/views/users/adduser.ejs:11: trailing whitespace.
+[32m+[m[41m  [m
+admin/views/users/adduser.ejs:20: trailing whitespace.
+[32m+[m[41m [m
+backend/.gitignore:4: trailing whitespace.
+[32m+[m[41m [m
+backend/.gitignore:5: trailing whitespace.
+[32m+[m[41m [m
+backend/.gitignore:15: trailing whitespace.
+[32m+[m[32myarn-debug.log*[m[41m [m
+backend/config/mailer.js:90: new blank line at EOF.
+backend/controllers/class.controller.js:413: leftover conflict marker
+backend/controllers/package.controller.js:111: trailing whitespace.
+[32m+[m[32m  //   });[m[41m [m
+backend/controllers/package.controller.js:112: trailing whitespace.
+[32m+[m[41m  [m
+backend/controllers/payment.controller.js:289: trailing whitespace.
+[32m+[m[41m      [m
+backend/controllers/payment.controller.js:342: trailing whitespace.
+[32m+[m[32mconst phonePeClientSecret = process.env.PHONEPE_CLIENT_SECRET || process.env.PHONEPE_SALT_KEY || "SANDBOX_SALT_KEY";[m[41m [m
+backend/controllers/payment.controller.js:354: trailing whitespace.
+[32m+[m[32m    phonePeClientId,[m[41m [m
+backend/controllers/payment.controller.js:355: trailing whitespace.
+[32m+[m[32m    phonePeClientSecret,[m[41m [m
+backend/controllers/payment.controller.js:356: trailing whitespace.
+[32m+[m[32m    phonePeClientVersion,[m[41m [m
+backend/controllers/payment.controller.js:381: trailing whitespace.
+[32m+[m[32m        phonepeS2SCallbackResponseBodyString[m[41m [m
+backend/controllers/review.controller.js:37: trailing whitespace.
+[32m+[m[41m    [m
+backend/controllers/support.controller.js:55: trailing whitespace.
+[32m+[m[41m          [m
+backend/controllers/support.controller.js:62: trailing whitespace.
+[32m+[m[41m          [m
+backend/controllers/support.controller.js:66: trailing whitespace.
+[32m+[m[41m          [m
+backend/models/class.js:72: trailing whitespace.
+[32m+[m[41m    [m
+backend/routes/admin.routes.js:2: trailing whitespace.
+[32m+[m[32mimport { auth ,role} from "../middlewares/auth.middleware.js";[m[41m [m
+backend/routes/coupon.routes.js:12: trailing whitespace.
+[32m+[m[32m    const coupon = await Coupon.findOne({[m[41m [m
+backend/routes/tutor.routes.js:40: new blank line at EOF.
+backend/syncdb.js:6: trailing whitespace.
+[32m+[m[32mconst LOCAL_URI = "mongodb://127.0.0.1:27017";[m[41m [m
+backend/utils/sendEmail.js:2: new blank line at EOF.
+frontend/app/globals.css:27: new blank line at EOF.
+frontend/app/layout.jsx:160: trailing whitespace.
+[32m+[m[41m        [m
+frontend/app/layout.jsx:181: trailing whitespace.
+[32m+[m[41m     [m
+frontend/app/payment/PaymentUPIContent/page.jsx:11: new blank line at EOF.
+frontend/app/payment/upi/PaymentUPIContent.jsx:23: trailing whitespace.
+[32m+[m[41m  [m
+frontend/package-lock.json:6155: leftover conflict marker
+frontend/package-lock.json:6156: leftover conflict marker
+frontend/package-lock.json:6186: leftover conflict marker
+frontend/src/App.css:61: new blank line at EOF.
+frontend/src/api/axios.instance.js:61: new blank line at EOF.
+frontend/src/api/classes.api.js:28: new blank line at EOF.
+frontend/src/authentication/ForgotPassword.jsx:7: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:13: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:15: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:18: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:21: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:26: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:30: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:32: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:44: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:47: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:57: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:64: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:68: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:75: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:82: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:88: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:107: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:119: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/ForgotPassword.jsx:134: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/authentication/Login.jsx:14: trailing whitespace.
+[32m+[m[41m [m
+frontend/
